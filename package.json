@@ -1,0 +1,21 @@
+{
+  "name": "railway-reservation-system",
+  "version": "1.0.0",
+  "description": "A modern Indian Railway reservation portal with coach berth matrix, live PNR tracking, and wallet management",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "railway",
+    "reservation-system",
+    "train-booking",
+    "indian-railways",
+    "javascript",
+    "tailwindcss",
+    "html5"
+  ],
+  "author": "",
+  "license": "MIT"
+}
